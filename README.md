@@ -1,12 +1,10 @@
 <div align="center">
-  <h1>Olá, Tudo bem? Eu sou o Gabriel Henrique 😃</h1>
-  <p align="center">
-    Graduando em Análise e Desenvolvimento de Sistemas pela Universidade Anhanguera de Minas Gerais. <br>
-    Estudante das áreas de Análise, Engenharia e Ciência de Dados. <br>
+  <h1>Olá, tudo bem? Eu sou o Gabriel Henrique 👋</h1>
+  <p>
+    <strong>Engenheiro de Dados</strong> · Python · PySpark · SQL · GCP · Azure Databricks <br>
+    Graduando em Análise e Desenvolvimento de Sistemas pela Universidade Anhanguera · Nova Lima, MG (Remoto)
   </p>
-</div>
 
-<div align="center">
   <a href="https://www.linkedin.com/in/gabriel-henrique1/" target="_blank">
     <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
@@ -15,107 +13,76 @@
   </a>
 </div>
 
-<div align="center" valign="top"><br>
-  <h2>Tecnologias 💻</h2></br>
-  <div>
-    <img src="https://user-images.githubusercontent.com/92809543/147505634-790c4187-0e0c-42cd-b3b5-b35c77c16347.png" width="80" height="80" alt="Tecnologia 1" />
-    <img src="https://upload.wikimedia.org/wikipedia/commons/6/63/Databricks_Logo.png" width="80" height="80" alt="Databricks" />
-    <img src="https://user-images.githubusercontent.com/92809543/147508656-c98f7a17-504e-40f2-b710-c5031c0198fd.png" width="80" height="80" alt="Tecnologia 2" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="80" height="80" alt="Jupyter" />
-    <img src="https://user-images.githubusercontent.com/92809543/147506898-cf34755f-ee0d-484e-8239-cb1ecb4982e4.png" width="80" height="80" alt="Tecnologia 3" />
-  </div>
-</div>
+---
+
+## 🛠️ Sobre mim
+
+Trabalho com **Engenharia de Dados**: construo e mantenho pipelines de dados, processos de ETL/ELT e arquiteturas de ingestão em nuvem. O foco é deixar os dados confiáveis, rastreáveis e prontos para virar decisão de negócio.
+
+- 🔄 **Pipelines ETL/ELT** com Python, PySpark e Power Automate, pensados para escalar e automatizar processos críticos
+- ☁️ **Ingestão em nuvem**: pipelines de atualização em tempo real no **BigQuery** a partir de bancos transacionais
+- 🧱 **Azure Databricks**: processamento e transformação de dados em larga escala com PySpark
+- 🔗 **Integração de múltiplas fontes**: GCP (BigQuery, Cloud Functions, GCS), SQL Server, APIs REST, Excel e CSV
+- 🗃️ **SQL avançado** em SQL Server, garantindo consistência, integridade e confiabilidade dos dados
+- ✅ **Qualidade e governança**: validações automatizadas, monitoramento, versionamento e rastreabilidade
+- 🤝 **Modelagem de dados** junto com analistas e áreas de negócio, entregando soluções analíticas acionáveis
+- 📝 **Documentação** de processos e versionamento com Git
+
+---
+
+## 💻 Stack
+
+**Linguagens & Processamento**
+<br>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+
+**Cloud & Plataformas de Dados**
+<br>
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+<img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" />
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+<img src="https://img.shields.io/badge/Cloud_Functions-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+
+**Automação, BI & Ferramentas**
+<br>
+<img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white" />
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+
+---
 
 <div align="center">
   <a href="https://github.com/GabrielHenrique620">
-    <img height="150em" src="https://github-readme-stats.vercel.app/api?username=GabrielHenrique620&count_private=true&include_all_commits=true&show_icons=true&theme=dracula&hide_border=false&show_owner=true" alt="Estatísticas do GitHub" />
-    <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielHenrique620&theme=dracula&hide_border=false&&layout=compact" alt="Linguagens mais usadas" />
+    <img height="150em" src="https://github-readme-stats.vercel.app/api?username=GabrielHenrique620&count_private=true&include_all_commits=true&show_icons=true&theme=dracula&hide_border=false" alt="Estatísticas do GitHub" />
+    <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielHenrique620&theme=dracula&hide_border=false&layout=compact" alt="Linguagens mais usadas" />
   </a>
 </div>
 
-<h2 align="center">🌟 Principais Projetos 🚀</h2>
+---
 
-<div align="center">
+## 🚀 Principais Projetos
 
-<table>
-  <thead>
-    <tr>
-      <th align="center">🌟 Projeto</th>
-      <th align="center">📄 Descrição</th>
-      <th align="center">💻 Tecnologias</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/GabrielHenrique620/analise_segmentacao_clientes" target="_blank"><strong>Análise de Segmentação de Clientes</strong></a>
-      </td>
-      <td align="center">Identificação de segmentos de clientes para insights estratégicos.</td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=for-the-badge" alt="Python">
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/GabrielHenrique620/projeto_bi_dre" target="_blank"><strong>Dashboard Financeira - DRE</strong></a>
-      </td>
-      <td align="center">Dashboard em Power BI para análise de Demonstrativo de Resultados.</td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/-Power%20BI-F2C811?logo=power-bi&logoColor=black&style=for-the-badge" alt="Power BI">
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/GabrielHenrique620/projeto_bi_sac" target="_blank"><strong>Dashboard SAC</strong></a>
-      </td>
-      <td align="center">Monitoramento de indicadores de atendimento ao cliente em Power BI.</td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/-Power%20BI-F2C811?logo=power-bi&logoColor=black&style=for-the-badge" alt="Power BI">
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/GabrielHenrique620/projeto_streamlit_dashboard_vendas" target="_blank"><strong>Dashboard de Vendas com Streamlit</strong></a>
-      </td>
-      <td align="center">Aplicação interativa para análise de vendas utilizando Streamlit.</td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=for-the-badge" alt="Python">
-        <img src="https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=for-the-badge" alt="Streamlit">
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/GabrielHenrique620/analise_ecomerce" target="_blank"><strong>Análise de E-commerce</strong></a>
-      </td>
-      <td align="center">Análise exploratória de dados de um e-commerce com Python.</td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=for-the-badge" alt="Python">
-      </td>
-    </tr>
-  </tbody>
-</table>
+| Projeto | Descrição | Tecnologias |
+|:--|:--|:--:|
+| [**Análise de Segmentação de Clientes**](https://github.com/GabrielHenrique620/analise_segmentacao_clientes) | Segmentação de clientes com clustering para gerar insights estratégicos. | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
+| [**Análise de E-commerce**](https://github.com/GabrielHenrique620/analise_ecomerce) | Análise exploratória do dataset público da Olist. | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
+| [**Dashboard de Vendas com Streamlit**](https://github.com/GabrielHenrique620/projeto_streamlit_dashboard_vendas) | Aplicação interativa para análise de vendas. | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat-square) |
+| [**Dashboard Financeira - DRE**](https://github.com/GabrielHenrique620/projeto_bi_dre) | Demonstrativo de Resultados em Power BI. | ![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?logo=powerbi&logoColor=black&style=flat-square) |
+| [**Dashboard SAC**](https://github.com/GabrielHenrique620/projeto_bi_sac) | Monitoramento de indicadores de atendimento em Power BI. | ![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?logo=powerbi&logoColor=black&style=flat-square) |
 
-</div>
+---
 
+## 📚 Estudando agora
 
-
-
-<div>
-  <h2 align="left">O que tenho estudado nos últimos meses:</h2>
-</div>
-
-<body>
-  <ul>
-    <li>Linguagem Python e suas principais bibliotecas (Pandas, Numpy, Matplotlib, Seaborn, Scikit-Learn);</li>
-    <li>Linguagem de Banco de Dados Relacionais (SQL);</li>
-    <li>Microsoft Power BI;</li>
-    <li>Microsoft Excel/VBA;</li>
-    <li>Microsoft Power Automate (fluxos e automações);</li>
-    <li>Ambientes de Programação e Versionamento (Jupyter, Git e GitHub);</li>
-    <li>Plataformas para análise e processamento de dados em larga escala (PySpark, Databricks);</li>
-    <li>Machine Learning: modelos supervisionados e não supervisionados (Regressão, Classificação, Clustering);</li>
-    <li>Análises preditivas e prescritivas;</li>
-    <li>Data Cleaning, Data Wrangling e Data Storytelling;</li>
-    <li>Estatística (Descritiva, Inferencial);</li>
-  </ul>
-</body>
+- Arquitetura Medallion (Bronze / Silver / Gold) e Lakehouse com Delta Lake
+- Orquestração de pipelines (Airflow / Databricks Workflows)
+- Modelagem dimensional e Data Warehousing
+- Machine Learning aplicado (regressão, classificação, clustering)
