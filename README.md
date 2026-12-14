@@ -80,9 +80,3 @@ Trabalho com **Engenharia de Dados**: construo e mantenho pipelines de dados, pr
 
 ---
 
-## 📚 Estudando agora
-
-- Arquitetura Medallion (Bronze / Silver / Gold) e Lakehouse com Delta Lake
-- Orquestração de pipelines (Airflow / Databricks Workflows)
-- Modelagem dimensional e Data Warehousing
-- Machine Learning aplicado (regressão, classificação, clustering)
